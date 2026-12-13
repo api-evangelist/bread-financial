@@ -66,18 +66,19 @@
 
 Bread Financial (formerly Alliance Data Systems) is a US consumer financial services company providing branded and co-brand credit cards, private-label and general-purpose lending, and point-of-sale buy-now-pay-later financing under the Bread Pay brand. Its developer surface, Bread Pay, exposes a REST API platform for merchants to embed installment and revolving financing into online and in-store checkout: the next-generation BreadPay Platform API (api.platform.breadpayments.com) manages buyers, merchant accounts, payment options, pricing, and the transaction lifecycle (authorize, capture, cancel, refund), secured with OAuth 2.0 client-credentials and JWT access tokens; a legacy Bread Classic Merchant API manages checkout carts and transactions; and browser (JavaScript) plus native iOS and Android SDKs render placements, prequalification (RTPS), and the Bread checkout modal on merchant storefronts. Bread also ships e-commerce platform plugins (Shopify, Magento 2, BigCommerce, WooCommerce, Miva, Volusion, Salesforce Commerce Cloud) and a partner sandbox. This profile was surfaced as a portfolio company of Bessemer Venture Partners.
 
-**Areas:** Company · Fintech · Payments · Buy Now Pay Later · Lending · Consumer Finance · Point-of-Sale · E-Commerce
+**Areas:** Company · Fintech · Payments · Buy Now Pay Later · Lending · Consumer Finance · Point-of-Sale · E-Commerce · Financial Services · Bread Pay · Private Label Credit · Co Brand Credit Cards
 
 ## Bread Financial on APIs.io
 
 Everything profiled for Bread Financial is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bread-financial/](https://apis.io/providers/bread-financial/)** — or go straight to one of the APIs or properties below.
 
-### APIs (26)
+### APIs (34)
 
 - [BreadPay Platform API](https://apis.io/apis/bread-financial/breadpay-platform-api/) — Next-generation Bread Pay REST API for managing buyers, merchant accounts, personalized payment options and pricing, and the merchant transaction lifecycle…
 - [Bread Pay API](https://apis.io/apis/bread-financial/bread-pay-api/) — The Bread Pay API enables merchants to integrate installment financing options into online and in-store checkout flows. Supports creating financing…
 - [Bread SplitPay API](https://apis.io/apis/bread-financial/split-pay-api/) — SplitPay is a short-term financing alternative for retail merchants, enabling customers to split purchases into manageable payments and helping retailers…
-- [Bread Financial Application API](https://apis.io/apis/bread-financial/bread-financial-application-api/) — The Application API from Bread Financial — 5 operation(s) for application.
+- [Bread Financial Application API](https://apis.io/apis/bread-financial/bread-financial-application-api/)
+- [Foundations API](https://apis.io/apis/bread-financial/foundations-api/) — The Application API from Bread Financial — 5 operation(s) for application.
 - [Bread Financial As Low As API](https://apis.io/apis/bread-financial/bread-financial-as-low-as-api/) — The As Low As API from Bread Financial — 2 operation(s) for as low as.
 - [Bread Financial Auth API](https://apis.io/apis/bread-financial/bread-financial-auth-api/) — Provides authentication support for BreadPayments platform
 - [Bread Financial Buyer API](https://apis.io/apis/bread-financial/bread-financial-buyer-api/) — The Buyer API from Bread Financial — 9 operation(s) for buyer.
@@ -100,6 +101,13 @@ Everything profiled for Bread Financial is published on APIs.io rather than in t
 - [Bread Financial Tradein API](https://apis.io/apis/bread-financial/bread-financial-tradein-api/) — The Tradein API from Bread Financial — 5 operation(s) for tradein.
 - [Bread Financial Transaction API](https://apis.io/apis/bread-financial/bread-financial-transaction-api/) — The Transaction API from Bread Financial — 15 operation(s) for transaction.
 - [Bread Financial Virtual Card API](https://apis.io/apis/bread-financial/bread-financial-virtual-card-api/) — The Virtual Card API from Bread Financial — 12 operation(s) for virtual card.
+- [Bread JavaScript SDK](https://apis.io/apis/bread-financial/bread-javascript-sdk/) — Browser-side JavaScript SDK that exposes the BreadPayments object for rendering the Bread modal, embedded placements, prequalification, and cart/checkout…
+- [Bread Financial Brand Partners iOS SDK](https://apis.io/apis/bread-financial/bread-financial-brand-partners-ios-sdk/) — Official Bread Financial mobile SDK for iOS published as breadfinancial-brand-partners-ios on the bppub GitHub organization. Provides batch prescreen,…
+- [Bread Financial Brand Partners Android SDK](https://apis.io/apis/bread-financial/bread-financial-brand-partners-android-sdk/) — Official Bread Financial mobile SDK for Android (Kotlin) published as breadfinancial-brand-partners-android on the bppub GitHub organization. Provides batch…
+- [Bread Webhooks](https://apis.io/apis/bread-financial/bread-webhooks/) — Outbound webhook system for the BreadPay Platform that notifies merchant systems of transaction lifecycle events. Documented under the BreadPay developer…
+- [Alliance Data Systems (Bread Financial Holdings) Carts API](https://apis.io/apis/bread-financial/alliance-data-systems-carts-api/) — Manage Bread shopping carts that initiate the BNPL checkout flow.
+- [Alliance Data Systems (Bread Financial Holdings) Shipping API](https://apis.io/apis/bread-financial/alliance-data-systems-shipping-api/) — Attach carrier and tracking-number information to a transaction.
+- [Alliance Data Systems (Bread Financial Holdings) Transactions API](https://apis.io/apis/bread-financial/alliance-data-systems-transactions-api/) — Manage completed Bread Pay transactions.
 
 ### Published properties
 
@@ -165,6 +173,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://platform-docs.breadpayments.com/bread-developers/docs/api-access)
 - [API reference](https://platform-docs.breadpayments.com/bread-developers/reference)
 - [Support](https://platform-docs.breadpayments.com/bread-onboarding/docs/support)
+- [Blog](https://newsroom.breadfinancial.com/rss.xml)
 - [Privacy policy](https://www.breadfinancial.com/en/privacy-policy.html)
 - [GitHub](https://github.com/bppub)
 
