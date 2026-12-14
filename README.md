@@ -72,9 +72,8 @@ Bread Financial (formerly Alliance Data Systems) is a US consumer financial serv
 
 Everything profiled for Bread Financial is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bread-financial/](https://apis.io/providers/bread-financial/)** — or go straight to one of the APIs or properties below.
 
-### APIs (34)
+### APIs (33)
 
-- [BreadPay Platform API](https://apis.io/apis/bread-financial/breadpay-platform-api/) — Next-generation Bread Pay REST API for managing buyers, merchant accounts, personalized payment options and pricing, and the merchant transaction lifecycle…
 - [Bread Pay API](https://apis.io/apis/bread-financial/bread-pay-api/) — The Bread Pay API enables merchants to integrate installment financing options into online and in-store checkout flows. Supports creating financing…
 - [Bread SplitPay API](https://apis.io/apis/bread-financial/split-pay-api/) — SplitPay is a short-term financing alternative for retail merchants, enabling customers to split purchases into manageable payments and helping retailers…
 - [Bread Financial Application API](https://apis.io/apis/bread-financial/bread-financial-application-api/)
